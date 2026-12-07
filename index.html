@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BREW CLUB — Bad Influence.</title>
+  <meta name="description" content="BREW CLUB — Bad Influence. Bold coffee, iced mocha, classic lattes, and flaky butter croissants.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:ital,wght@0,400;0,500;0,600;0,700;0,800;1,600;1,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- A. Navigation -->
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="#home" class="brand-wordmark">BREW CLUB</a>
+
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <ul class="nav-links">
+          <li><a href="#home">HOME</a></li>
+          <li><a href="#menu">MENU</a></li>
+          <li><a href="#our-story">OUR STORY</a></li>
+          <li><a href="#find-us">FIND US</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#menu" class="btn btn-pink btn-nav-order">
+          ORDER NOW <span class="order-count" id="orderCount" hidden>0</span>
+        </a>
+        <button
+          type="button"
+          class="mobile-menu-toggle"
+          id="mobileMenuToggle"
+          aria-expanded="false"
+          aria-controls="mobileNav"
+          aria-label="Open navigation menu"
+        >
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <nav class="mobile-nav" id="mobileNav" aria-label="Mobile navigation" hidden>
+      <ul class="mobile-nav-links">
+        <li><a href="#home">HOME</a></li>
+        <li><a href="#menu">MENU</a></li>
+        <li><a href="#our-story">OUR STORY</a></li>
+        <li><a href="#find-us">FIND US</a></li>
+        <li>
+          <a href="#menu" class="btn btn-pink mobile-order-btn">ORDER NOW</a>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- B. Hero -->
+    <section id="home" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-title-group">
+          <h1 class="hero-heading">
+            <span>BREW</span>
+            <span>CLUB</span>
+          </h1>
+          <div class="hero-tagline-wrap">
+            <p class="hero-tagline">BAD INFLUENCE.</p>
+          </div>
+        </div>
+
+        <div class="hero-actions">
+          <a href="#menu" class="btn btn-pink">GET YOUR FIX &rarr;</a>
+          <a href="#menu" class="btn btn-cream">EXPLORE MENU</a>
+        </div>
+
+        <div class="hero-visual" aria-hidden="true">
+          <!-- Pink starburst behind the iced mocha -->
+          <svg class="hero-burst" viewBox="0 0 400 400" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path
+              d="M200 18L235 102L322 52L294 142L388 158L318 220L376 296L282 288L280 382L214 316L154 388L148 294L52 326L102 244L18 208L104 168L54 88L148 112L152 20L200 18Z"
+              fill="#FF78A8"
+            />
+          </svg>
+
+          <!-- Sap-green and ink-black hand-drawn graphic accents -->
+          <svg class="hero-accents" viewBox="0 0 420 420" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <!-- Top-left black burst lines -->
+            <path d="M58 115L22 92" stroke="#171717" stroke-width="5" stroke-linecap="round"/>
+            <path d="M50 142L12 136" stroke="#171717" stroke-width="5" stroke-linecap="round"/>
+            <path d="M68 170L30 182" stroke="#171717" stroke-width="5" stroke-linecap="round"/>
+            <!-- Sap-green leaf/sparkle accents -->
+            <path d="M342 74C354 60 374 62 380 78C364 86 350 86 342 74Z" fill="#507D2A" stroke="#171717" stroke-width="3.5"/>
+            <path d="M44 268C58 256 76 264 76 280C60 286 48 280 44 268Z" fill="#507D2A" stroke="#171717" stroke-width="3.5"/>
+            <!-- Small black cross/sparkle -->
+            <path d="M358 320L376 320M367 311L367 329" stroke="#171717" stroke-width="4.5" stroke-linecap="round"/>
+          </svg>
+
+          <img
+            src="assets/images/iced-mocha.png"
+            alt="Tall glass of BREW CLUB iced mocha topped with whipped cream and chocolate drizzle"
+            class="hero-drink-img"
+            width="600"
+            height="600"
+          >
+        </div>
+      </div>
+    </section>
+
+    <!-- C. Our Favourites -->
+    <section id="menu" class="menu-section">
+      <div class="container">
+        <h2 class="section-heading">THE USUAL SUSPECTS.</h2>
+
+        <div class="product-grid">
+          <!-- Card 1: Golden Hour -->
+          <article class="product-card card-yellow">
+            <div class="card-media">
+              <img
+                src="assets/images/classic-latte.png"
+                alt="Classic Latte in a sap-green ceramic cup with rosetta latte art"
+                class="card-img"
+                width="400"
+                height="400"
+              >
+            </div>
+            <div class="card-body">
+              <h3 class="card-title">GOLDEN HOUR</h3>
+              <p class="card-desc">Classic Latte</p>
+              <p class="card-price">&#8377;149</p>
+              <button type="button" class="btn btn-pink btn-card-add" data-item="Golden Hour">
+                ADD TO ORDER +
+              </button>
+            </div>
+            <svg class="card-doodle card-doodle-left" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+              <path d="M8 26C12 16 20 20 26 10" stroke="#FF78A8" stroke-width="4" stroke-linecap="round"/>
+            </svg>
+          </article>
+
+          <!-- Card 2: Mocha Madness -->
+          <article class="product-card card-pink">
+            <div class="card-media">
+              <img
+                src="assets/images/iced-mocha.png"
+                alt="Iced Mocha with whipped cream, chocolate drizzle, and chocolate chunks"
+                class="card-img card-img-tall"
+                width="400"
+                height="400"
+              >
+            </div>
+            <div class="card-body">
+              <h3 class="card-title">MOCHA MADNESS</h3>
+              <p class="card-desc">Mocha</p>
+              <p class="card-price">&#8377;179</p>
+              <button type="button" class="btn btn-pink btn-card-add" data-item="Mocha Madness">
+                ADD TO ORDER +
+              </button>
+            </div>
+            <svg class="card-doodle card-doodle-left" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+              <path d="M10 12L18 24L26 12" stroke="#FCEB55" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </article>
+
+          <!-- Card 3: Butter Babe -->
+          <article class="product-card card-green">
+            <div class="card-media">
+              <img
+                src="assets/images/butter-croissant.png"
+                alt="Freshly baked flaky butter croissant on a sap-green plate"
+                class="card-img"
+                width="400"
+                height="400"
+              >
+            </div>
+            <div class="card-body">
+              <h3 class="card-title">BUTTER BABE</h3>
+              <p class="card-desc">Butter Croissant</p>
+              <p class="card-price">&#8377;99</p>
+              <button type="button" class="btn btn-pink btn-card-add" data-item="Butter Babe">
+                ADD TO ORDER +
+              </button>
+            </div>
+            <svg class="card-doodle card-doodle-left" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+              <path d="M8 22L24 12M12 28L28 18" stroke="#FF78A8" stroke-width="4" stroke-linecap="round"/>
+            </svg>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- D. Our Story -->
+    <section id="our-story" class="story-section" aria-label="Our Story">
+      <div class="container story-grid">
+        <div class="story-media">
+          <img
+            src="assets/images/classic-latte.png"
+            alt="BREW CLUB classic latte in a green cup"
+            class="story-img"
+            width="380"
+            height="380"
+          >
+        </div>
+
+        <div class="story-copy">
+          <p class="story-quote">
+            Born for the bold.<br>
+            Brewed for the restless.
+          </p>
+        </div>
+
+        <div class="story-sticker-wrap">
+          <div class="story-sticker">
+            <span>EST. FOR THE</span>
+            <span>OBSESSED.</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- E. Find Us -->
+    <section id="find-us" class="find-us-section">
+      <div class="container find-us-grid">
+        <div class="find-us-intro">
+          <h2 class="find-us-heading">
+            GET LOST<br>
+            (IN COFFEE).
+          </h2>
+          <p class="find-us-address">
+            42 Espresso Alley, Neon District<br>
+            Brewtown 400099 (Fictional Flagship)
+          </p>
+        </div>
+
+        <div class="find-us-map-card" aria-label="Stylized neighborhood map showing BREW CLUB location">
+          <svg class="map-graphic" viewBox="0 0 360 210" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Map pin at 42 Espresso Alley, Brewtown">
+            <!-- Map background -->
+            <rect width="360" height="210" fill="#F8F4E9"/>
+            <!-- Parks / green blocks -->
+            <rect x="18" y="16" width="84" height="58" rx="6" fill="#C9D8B6"/>
+            <rect x="248" y="124" width="96" height="68" rx="6" fill="#C9D8B6"/>
+            <!-- City blocks -->
+            <rect x="122" y="16" width="106" height="58" rx="4" fill="#E9E3D3"/>
+            <rect x="248" y="16" width="96" height="58" rx="4" fill="#E9E3D3"/>
+            <rect x="18" y="96" width="84" height="96" rx="4" fill="#E9E3D3"/>
+            <rect x="122" y="96" width="106" height="44" rx="4" fill="#E9E3D3"/>
+            <rect x="122" y="156" width="106" height="36" rx="4" fill="#E9E3D3"/>
+            <!-- Streets -->
+            <path d="M0 84H360" stroke="#171717" stroke-width="3"/>
+            <path d="M112 0V210" stroke="#171717" stroke-width="3"/>
+            <path d="M238 0V210" stroke="#171717" stroke-width="3"/>
+            <path d="M112 148H238" stroke="#171717" stroke-width="2.5"/>
+            <path d="M238 114H360" stroke="#171717" stroke-width="2.5"/>
+            <!-- Pink map pin -->
+            <g transform="translate(154, 46)">
+              <ellipse cx="21" cy="64" rx="12" ry="4" fill="#171717" opacity="0.22"/>
+              <path
+                d="M21 2C9.402 2 0 11.402 0 23C0 38.75 21 62 21 62C21 62 42 38.75 42 23C42 11.402 32.598 2 21 2Z"
+                fill="#FF78A8"
+                stroke="#171717"
+                stroke-width="3.5"
+              />
+              <circle cx="21" cy="22" r="7.5" fill="#F8F4E9" stroke="#171717" stroke-width="3"/>
+            </g>
+          </svg>
+        </div>
+
+        <div class="find-us-hours">
+          <div class="hours-header">
+            <svg class="clock-icon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <circle cx="12" cy="12" r="9.5" stroke="#171717" stroke-width="2.5"/>
+              <path d="M12 7V12L15.5 14" stroke="#171717" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            <h3 class="hours-title">OPENING HOURS</h3>
+          </div>
+
+          <dl class="hours-list">
+            <div class="hours-row">
+              <dt>Mon - Fri</dt>
+              <dd>8:00 AM - 10:00 PM</dd>
+            </div>
+            <div class="hours-row">
+              <dt>Sat - Sun</dt>
+              <dd>9:00 AM - 11:00 PM</dd>
+            </div>
+          </dl>
+
+          <a href="#find-us" class="btn btn-pink btn-directions" id="directionsBtn">
+            GET DIRECTIONS &rarr;
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- F. Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand-group">
+        <a href="#home" class="footer-logo">BREW CLUB</a>
+        <span class="footer-divider" aria-hidden="true">|</span>
+        <a
+          href="https://instagram.com"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="footer-instagram"
+          aria-label="Follow BREW CLUB on Instagram"
+        >
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <rect x="3" y="3" width="18" height="18" rx="5"/>
+            <circle cx="12" cy="12" r="4"/>
+            <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/>
+          </svg>
+        </a>
+      </div>
+
+      <nav class="footer-nav" aria-label="Footer navigation">
+        <a href="#home">HOME</a>
+        <a href="#menu">MENU</a>
+        <a href="#our-story">OUR STORY</a>
+      </nav>
+
+      <p class="footer-copy">&copy; 2026 BREW CLUB.</p>
+    </div>
+  </footer>
+
+  <!-- Minimal live feedback toast for Add to Order / Directions -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
