@@ -16,7 +16,7 @@ A responsive, neo-brutalist coffee brand landing page built with semantic HTML5,
 
 **Desktop Homepage — Navigation & Hero**
 
-![Desktop Homepage — Navigation and Hero](screenshots/BREW%20CLUB%20%E2%80%94%20Bad%20Influence.%20-%20Google%20Chrome%2007-12-2026%2014_38_58.png)
+![Desktop Homepage — Navigation and Hero](screenshots/desktop-home.png)
 
 **Desktop Menu Section — The Usual Suspects**
 
@@ -81,9 +81,9 @@ coffee/
 │       ├── classic-latte.png
 │       └── iced-mocha.png
 ├── screenshots/
-│   ├── BREW CLUB — Bad Influence. - Google Chrome 07-12-2026 14_38_58.png
 │   ├── BREW CLUB — Bad Influence. - Google Chrome 07-12-2026 14_45_58.png
-│   └── BREW CLUB — Bad Influence. - Google Chrome 07-12-2026 14_46_14.png
+│   ├── BREW CLUB — Bad Influence. - Google Chrome 07-12-2026 14_46_14.png
+│   └── desktop-home.png
 ├── index.html
 ├── script.js
 ├── styles.css
