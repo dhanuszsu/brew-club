@@ -26,10 +26,6 @@ A responsive, neo-brutalist coffee brand landing page built with semantic HTML5,
 
 ![Desktop Story, Find Us and Footer](screenshots/BREW%20CLUB%20%E2%80%94%20Bad%20Influence.%20-%20Google%20Chrome%2007-12-2026%2014_46_14.png)
 
-### Mobile Preview
-
-> *No mobile screenshots are currently present in `screenshots/`. Add mobile captures to `screenshots/` and link them here if needed.*
-
 ---
 
 ## 2. Project Objective
